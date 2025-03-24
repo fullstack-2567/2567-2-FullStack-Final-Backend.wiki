@@ -124,7 +124,7 @@ AUTH_USER_DISABLED | 403 | บัญชีผู้ใช้ถูกปิด�
 <li>เมื่อ <code>access_token</code> หมดอายุ ให้ขอ token ใหม่ด้วย <code>POST /api/auth/refresh</code></li>
 <li>เมื่อต้องการออกจากระบบ ให้เรียกใช้ <code>POST /api/auth/logout</code></li>
 </ol>
-<h4>Security Best Practices:</h4>
+<h4>ความปลอดภัย</h4>
 <ul>
 <li><code>access_token</code> มีอายุการใช้งานจำกัด (1 ชั่วโมง)</li>
 <li><code>refresh_token</code> มีอายุการใช้งานนานกว่า (30 วัน) และสามารถใช้ได้เพียงครั้งเดียว</li>
