@@ -91,7 +91,7 @@
     "birthdate": "1990-01-01",
     "created_at": "YYYY-MM-DD HH:MM:SS",
     "updated_at": "YYYY-MM-DD HH:MM:SS",
-    "roles": ["student"]
+    "roles": "student"
   }
 }
 </code></pre>
