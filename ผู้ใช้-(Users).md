@@ -31,7 +31,7 @@
         "sex": "male|female|other",
         "birthdate": "YYYY-MM-DD",
         "created_at": "YYYY-MM-DD HH:MM:SS",
-        "roles": ["student"]
+        "roles": "student"
       }
     ]
   }
@@ -58,7 +58,7 @@
     "sex": "male|female|other",
     "birthdate": "YYYY-MM-DD",
     "created_at": "YYYY-MM-DD HH:MM:SS",
-    "roles": ["student"]
+    "roles": "student"
   }
 }
 </code></pre>
