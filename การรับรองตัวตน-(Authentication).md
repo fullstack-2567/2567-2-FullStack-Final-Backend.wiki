@@ -98,7 +98,7 @@
     "sex": "male|female|other",
     "birthdate": "YYYY-MM-DD",
     "created_at": "YYYY-MM-DD HH:MM:SS",
-    "roles": ["student"]
+    "roles": "user"
   }
 }
 </code></pre>
