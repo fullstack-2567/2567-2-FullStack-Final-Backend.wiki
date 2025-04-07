@@ -21,7 +21,7 @@ getProfile(@Req() req) {
 ```
 👮‍♂️ เปิดเฉพาะ role ที่กำหนด
 ```ts
-@Roles(UserRole.ADMIN)
+@Roles('admin')
 @Get('admin-only')
 getAdminData() {
   return { message: 'เฉพาะแอดมินเข้าได้' };
@@ -29,7 +29,7 @@ getAdminData() {
 ```
 👥 เปิดให้หลาย role เข้าได้
 ```ts
-@Roles(UserRole.ADMIN, UserRole.MODERATOR)
+@Roles('admin', 'mod')
 @Get('mod-or-admin')
 getSpecialData() {
   return { message: 'แอดมินหรือม็อดเข้าได้' };
